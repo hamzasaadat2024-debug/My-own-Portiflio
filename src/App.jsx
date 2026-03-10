@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import Sidebar from "./Components/Layout/Sidebar";
 import AppRoutes from "./Routes/AppRoutes";
 import { HiMenu } from "react-icons/hi";
+import TestingNotice from "./Components/TestingNotice";
 
 const App = () => {
   const [open, setOpen] = useState(false);
@@ -22,6 +23,7 @@ const App = () => {
 
       {/* Main Content */}
       <main className="flex-1 lg:ml-[250px] h-screen overflow-y-auto p-6">
+        <TestingNotice />
         <AppRoutes />
       </main>
     </div>

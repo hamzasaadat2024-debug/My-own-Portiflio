@@ -3,7 +3,7 @@ import { FiArrowUpRight } from "react-icons/fi";
 
 const Footer = () => {
   return (
-    <footer className="bg-black text-white px-6 md:px-16 lg:px-24 py-12">
+    <footer className="bg-black text-white  md:px-16 lg:px-24 py-12">
       {/* Top Section */}
       <div className="flex flex-col md:flex-row md:justify-between md:items-start gap-10 mb-10">
         {/* Left: Contact */}
